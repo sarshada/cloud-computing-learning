@@ -10,3 +10,13 @@ Topics I plan to learn:
 - Git and GitHub
 - AWS
 - Cloud Security
+Day 1
+
+What is Cloud Computing?
+
+Cloud computing means using computing services such as storage, servers, and software through the internet.
+
+Examples:
+- Google Drive
+- Gmail
+- OneDrive
