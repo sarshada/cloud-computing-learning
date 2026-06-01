@@ -10,6 +10,7 @@ Topics I plan to learn:
 - Git and GitHub
 - AWS
 - Cloud Security
+- 
 Day 1
 
 What is Cloud Computing?
